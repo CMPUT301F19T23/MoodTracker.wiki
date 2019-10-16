@@ -2,14 +2,14 @@
 
 ### Team Members:
 
-Ohi Ahimie - Ohi-Ahimie
+* Ohi Ahimie - Ohi-Ahimie
 
-George Li - 9614
+* George Li - 9614
 
-Ivan Xu - Xuhf0429
+* Ivan Xu - Xuhf0429
 
-Jiawang Lin - Jiawang L
+* Jiawang Lin - Jiawang L
 
-Connor Neureuter - Connor-Neureuter
+* Connor Neureuter - Connor-Neureuter
 
-Chaoyi Cheng - Chaoyi
+* Chaoyi Cheng - Chaoyi
