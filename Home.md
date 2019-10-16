@@ -13,3 +13,19 @@
 * Connor Neureuter - Connor-Neureuter
 
 * Chaoyi Cheng - Chaoyi
+
+### Project Part 2 Deliverables
+
+* Working On it
+
+### Project Part 3 Deliverables
+
+* To Be Completed
+
+### Project Part 4 Deliverables
+
+* To Be Completed
+
+### Project Part 5 Deliverables
+
+* To Be Completed
