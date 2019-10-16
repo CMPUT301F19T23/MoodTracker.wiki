@@ -1,6 +1,6 @@
-### Welcome to the MoodTracker wiki!
+## Welcome to the MoodTracker wiki!
 
-## Team Members:
+### Team Members:
 
 Ohi Ahimie, 
 
