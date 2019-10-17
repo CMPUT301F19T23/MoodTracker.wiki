@@ -4,7 +4,7 @@
 
 * Ohi Ahimie - Ohi-Ahimie
 
-* George Li - 9614
+* Jianxiang Li - 9614
 
 * Ivan Xu - Xuhf0429
 
