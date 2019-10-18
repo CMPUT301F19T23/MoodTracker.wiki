@@ -58,6 +58,10 @@ self's profile
 
 a list contains moods one follows
 
+**follow request list**
+
+a list contains others' follow request
+
 ## Process
 
 **add**
