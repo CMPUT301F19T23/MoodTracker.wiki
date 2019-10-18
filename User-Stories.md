@@ -1,6 +1,6 @@
 ## Mood
-[US 01.01.01](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood-1)  
-[US 01.02.01](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood-1)
+[US 01.01.01](#01.01.01)  
+[US 01.02.01](#01.01.02)
 ## Other Moods Details
 ## Profile
 ## Mood History
@@ -10,5 +10,30 @@
 ## Mood
 | Type  | Description|
 | ------------- | ------------- |
-|User Story ID | US 01.01.01  |
+|User Story ID | <a name="01.01.01">**US 01.01.01**</a>  |
 | Description | Content Cell  |
+
+| Type  | Description|
+| ------------- | ------------- |
+|User Story ID | <a name="01.01.01">**US 01.01.01**</a>  |
+| Description | Content Cell  |
+
+| Type  | Description|
+| ------------- | ------------- |
+|User Story ID | <a name="01.01.01">**US 01.01.01**</a>  |
+| Description | Content Cell  |
+
+| Type  | Description|
+| ------------- | ------------- |
+|User Story ID | <a name="01.01.02">**US 01.01.02**</a>  |
+| Description | Content Cell  |
+| Type  | Description|
+| ------------- | ------------- |
+|User Story ID | <a name="01.01.02">**US 01.01.02**</a>  |
+| Description | Content Cell  |
+
+| Type  | Description|
+| ------------- | ------------- |
+|User Story ID | <a name="01.01.02">**US 01.01.02**</a>  |
+| Description | Content Cell  |
+
