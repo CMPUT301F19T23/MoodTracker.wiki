@@ -72,48 +72,48 @@
 ## Profile
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
-| US ID | <a name="02.01.01">US 02.01.01</a>  |
+| US ID | <a name="03.01.01">US 03.01.01</a>  |
 | Description | As a user, I want a profile with a unique username.  |
 
 ## Mood History
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
-| US ID | <a name="02.01.01">US 02.01.01</a>  |
+| US ID | <a name="04.01.01">US 04.01.01</a>  |
 | Description | As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first). |
 
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
-| US ID | <a name="02.02.01">US 02.02.01</a>  |
+| US ID | <a name="04.02.01">US 04.02.01</a>  |
 | Description | As a participant, I want to filter my mood history list to show only mood events with a particular emotional state. |
 
 ## Mood Following and Sharing
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
-| US ID | <a name="01.01.01">US 01.01.01</a>  |
+| US ID | <a name="05.01.01">US 05.01.01</a>  |
 | Description | As a participant, I want to ask another participant to follow their most recent mood event. |
 
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
-| US ID | <a name="01.02.01">US 01.02.01</a>  |
+| US ID | <a name="05.02.01">US 05.02.01</a>  |
 | Description | As a participant, I want to grant another participant permission to follow my most recent mood event. |
 
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
-| US ID | <a name="01.03.01">US 01.03.01</a>  |
+| US ID | <a name="05.03.01">US 05.03.01</a>  |
 | Description | As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).  |
 
 ## Geolocation and Maps
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
-| US ID | <a name="01.01.01">US 01.01.01</a>  |
+| US ID | <a name="06.01.01">US 06.01.01</a>  |
 | Description | As a participant, I want to optionally attach my current location to a mood event.  |
 
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
-| US ID | <a name="01.02.01">US 01.02.01</a>  |
+| US ID | <a name="06.02.01">US 06.02.01</a>  |
 | Description | As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations). |
 
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
-| US ID | <a name="01.03.01">US 01.03.01</a>  |
+| US ID | <a name="06.03.01">US 06.03.01</a>  |
 | Description | As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).  |
