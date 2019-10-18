@@ -28,7 +28,7 @@
 [US 06.03.01](#06.03.01) 
    
 ## Mood
-| <div style="width:150px">Type</div>  | Description| Points | Risk | 
+| <div style="width:150px">Type</div>  | <div style="width:150px">Description</div> | Points | Risk | 
 |  :---:   | --------------------------------------- |  :---:   | :---:  | 
 | US ID | <a name="01.01.01">US 01.01.01</a>  | 1 | 1 | 
 | Description | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.  |
@@ -70,7 +70,7 @@
 | Description | As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.  |
 
 ## Profile
-| <div style="width:150px">Type</div>   | Description| Points | Risk |
+| <div style="width:150px">Type</div>   | <div style="width:150px">Description</div> | Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
 | US ID | <a name="03.01.01">US 03.01.01</a>  |
 | Description | As a user, I want a profile with a unique username.  |
