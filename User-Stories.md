@@ -26,13 +26,13 @@
 [US 06.01.01](#06.01.01)  
 [US 06.02.01](#06.02.01)  
 [US 06.03.01](#06.03.01) 
-   
+  
 ## Mood
-| Type | Description | Points | Risk | 
-|  :---:   | --------------------------------------- |  :---:   | :---:  | 
-| US ID | <a name="01.01.01">US 01.01.01</a>  | 1 | 1 | 
-| Description | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.  |
-| Rationale | So the user can periodically track the mood stability with details.  |
+ Type | Description | Points | Risk  |
+ :---: | ------------ |  :---:   | :---: |
+ US ID | <a name="01.01.01">US 01.01.01</a> <td rowspan=3> 1 </td> <td rowspan=3> 2 </td>
+ Description | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.|
+ Rationale | So the user can periodically track the mood stability with details.|  
 
 | Type  | Description| Points | Risk | 
 |  :---:   | --------------------------------------- |  :---:   | :---:  | 
