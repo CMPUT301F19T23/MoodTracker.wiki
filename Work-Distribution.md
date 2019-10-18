@@ -23,4 +23,4 @@ Connor Neureuter:
 * Main Wiki set-up
 
 George Li:
-* glossary
+* Glossary
