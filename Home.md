@@ -19,7 +19,9 @@
 * Working On it
 
 [User Story](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories)
-
+[UI Mockup](https://github.com/CMPUT301F19T23/MoodTracker/wiki/UI-Mockup)
+[UML Diagram](https://github.com/CMPUT301F19T23/MoodTracker/wiki/UML-Diagram)
+[Glossary](https://github.com/CMPUT301F19T23/MoodTracker/wiki/Glossary)
 ### Project Part 3 Deliverables
 
 * To Be Completed
