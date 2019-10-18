@@ -100,10 +100,45 @@ allow other users to follow oneself
 
 select a location on map
 
-**display_my_map**
+**display my map**
 
 show a map and emotional states of moods in self's profile that have locations
 
-**display_other_map**
+**display other map**
 
 show a map and emotional states and usernames of moods in following list that have locations
+
+## View
+
+**my list screen**
+
+display self's profile
+
+
+**add mood screen**
+
+user can add mood on this screen, it allows to input date, time, emotional state, reason, and social situation
+
+**edit mood screen**
+
+user can see and make changes on their previous input of a mood on this screen
+
+**delete screen**
+
+user can delete moods on this screen
+
+**view screen**
+
+this screen shows all attributes of a selected mood, but not allowed to make changes on it
+
+**filer screen**
+
+this screen allows user to input a string as keyword for filter process
+
+**follow screen**
+
+this screen allows user to follow others' moods
+
+**grant screen**
+
+this screen shows all the follow request and allows user to grant them
