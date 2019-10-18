@@ -10,7 +10,7 @@ US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbs
 ### Other Moods Details
 US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
-[US 02.01.01](#02.01.01) | Brief Textual Explain  | 2 | low |  
+[US 02.01.01](#02.01.01) | Brief Textual Explain  | 1 | low |  
 [US 02.02.01](#02.02.01) | Insert a Photograph| 3 | low | 
 [US 02.03.01](#02.03.01) | State Social Situation| 1 | low |    
 
@@ -22,13 +22,13 @@ US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbs
 ### Mood History
 US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
-[US 04.01.01](#04.01.01) | View Sorted mood history | 1 | low |  
+[US 04.01.01](#04.01.01) | View Sorted mood history | 2 | low |  
 [US 04.02.01](#04.02.01) | Mood Filter | 1 | low |
 
 ### Mood Following and Sharing
 US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
-[US 05.01.01](#05.01.01) | Follow Others | 1 | low | 
+[US 05.01.01](#05.01.01) | Follow Others | 2 | low | 
 [US 05.02.01](#05.02.01) | Allow to Follow | 1 | low | 
 [US 05.03.01](#05.03.01) | Friends Mood Events View | 2 | low | 
   
