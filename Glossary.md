@@ -114,7 +114,7 @@ show a map and emotional states and usernames of moods in following list that ha
 
 ## View
 
-**list screen**
+**display screen**
 
 display a list of moods
 
