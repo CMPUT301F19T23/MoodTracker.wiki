@@ -1,5 +1,5 @@
 ### Mood
-US ID | Description | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
 [US 01.01.01](#01.01.01) | Add mood event| |
 [US 01.02.01](#01.02.01) | Add emotions & color| |
@@ -8,25 +8,25 @@ US ID | Description | Points | Risk  |
 [US 01.05.01](#01.05.01) | Add mood event| |  
 
 ### Other Moods Details
-US ID | Description | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
 [US 02.01.01](#02.01.01) | Brief Textual Explain||  
 [US 02.02.01](#02.02.01) | Insert a Photograph||  
 [US 02.03.01](#02.03.01) | Describe Social Situation||    
 
 ### Profile
-US ID | Description | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
 [US 03.01.01](#03.01.01) | Unique User Profile||
 
 ### Mood History
-US ID | Description | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
 [US 04.01.01](#04.01.01) | View sorted mood history||  
 [US 04.02.01](#04.02.01) |Filter mood history with emoji and colors||
 
 ### Mood Following and Sharing
-US ID | Description | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
 [US 05.01.01](#05.01.01) | Follow other people 
 [US 05.02.01](#05.02.01) | Allow others to follow
@@ -34,7 +34,7 @@ US ID | Description | Points | Risk  |
   
 
 ### Geolocation and Maps
-US ID | Description | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
 [US 06.01.01](#06.01.01)  
 [US 06.02.01](#06.02.01)  
