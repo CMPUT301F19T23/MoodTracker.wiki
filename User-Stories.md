@@ -11,7 +11,7 @@ US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbs
 US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
 [US 02.01.01](#02.01.01) | Brief Textual Explain  | 1 | low |  
-[US 02.02.01](#02.02.01) | Insert a Photograph| 3 | low | 
+[US 02.02.01](#02.02.01) | Insert a Photograph| 3 | medium | 
 [US 02.03.01](#02.03.01) | State Social Situation| 1 | low |    
 
 ### Profile
@@ -36,9 +36,9 @@ US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbs
 ### Geolocation and Maps
 US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
-[US 06.01.01](#06.01.01) | Attach Current Location | 5 | low | 
-[US 06.02.01](#06.02.01) | Map of Mood Events | 5 | low | 
-[US 06.03.01](#06.03.01) | Friend's Map of Moods Events| 5 | low | 
+[US 06.01.01](#06.01.01) | Attach Current Location | 5 | medium | 
+[US 06.02.01](#06.02.01) | Map of Mood Events | 5 | medium | 
+[US 06.03.01](#06.03.01) | Friend's Map of Moods Events| 5 | medium | 
 
 
 ## Mood
