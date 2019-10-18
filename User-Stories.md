@@ -32,13 +32,13 @@
 |  :---:   | --------------------------------------- |  :---:   | :---:  | 
 | US ID | <a name="01.01.01">US 01.01.01</a>  | 1 | 1 | 
 | Description | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.  |
-| Rationale | so that |
+| Rationale | so that I can track the stability of my mood with details periodically.  |
 
 | Type  | Description| Points | Risk | 
 |  :---:   | --------------------------------------- |  :---:   | :---:  | 
 | US ID | <a name="01.02.01">US 01.02.01</a>  |
 | Description | As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.  |
-| Rationale | so the user can be easily distinguishable and keep track of the moods. |
+| Rationale | so that I can be easily distinguish and keep track of the moods. |
 
 | Type  | Description| Points | Risk | 
 |  :---:   | --------------------------------------- |  :---:   | :---:  | 
