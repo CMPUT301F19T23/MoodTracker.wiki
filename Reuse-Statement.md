@@ -1,1 +1,1 @@
-[LICENSE ](https://github.com/CMPUT301F19T23/MoodTracker/blob/master/LICENSE)
+[GNU General Public License v3.0](https://github.com/CMPUT301F19T23/MoodTracker/blob/master/LICENSE)
