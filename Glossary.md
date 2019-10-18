@@ -1,11 +1,30 @@
-**User:** The user is the person who has downloaded and is currently using the app. The user signs up for the app with a password and a username that will be visible to others.
+## MoodTracker
 
-**Participant:** The person who will add their moods and can edit their mood history. Participants can also follow other participants to view their current moods. 
+an app that records people's mood and shares with others
 
-**Map:** This is the picture of the geographical area that the user is at, and contains location pins for all of the users inputted moods.
+## People
 
-**Mood:** This is what the app is about, users can share what emotions they are feeling at the current time, or even a past event.
+**User/Participant:** people who download and is currently using the app. They can add their moods, edit their mood history, and follow each other to view their current moods.
 
-**Emoji:** These are little pictures of faces that go in accord with a mood. They are used to get a quick read for what the user is feeling for each associated mood without having to read the info along with it.
+**Owner:** person who posted the mood that someone is viewing.
 
-**Owner:** This is the person who posted the mood that someone is viewing.
+## Profile
+
+**Profile:** a list with a username that stores user's moods
+
+**Mood:** an object contains time, date, emotional state, reason and social situation
+
+**Emoji:** little pictures of faces that go in accord with a mood. They are used to get a quick read for what the user is feeling for each associated mood without having to read the info along with it.
+
+**Map:** a picture of the geographical area that the user is at, and contains location pins for all of the users inputted moods.
+
+
+## Process
+
+**add** create a new mood event in profile
+
+**view** see all the attributes of a mood object
+
+**edit** make changes to a mood object
+
+**delete** remove a mood object from profile
