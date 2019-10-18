@@ -70,7 +70,7 @@
 | Description | As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.  |
 
 ## Profile
-| Type  | Description| Points | Risk |
+| <div style="width:150px">Type</div>   | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
 | US ID | <a name="03.01.01">US 03.01.01</a>  |
 | Description | As a user, I want a profile with a unique username.  |
