@@ -118,7 +118,6 @@ show a map and emotional states and usernames of moods in following list that ha
 
 display self's profile
 
-
 **add mood screen**
 
 user can add mood on this screen, it allows to input date, time, emotional state, reason, and social situation
@@ -145,4 +144,8 @@ this screen allows user to follow others' moods
 
 **grant screen**
 
-this screen shows all the follow request and allows user to grant them
+this screen shows follow request list and allows user to grant
+
+**map screen**
+
+display map
