@@ -6,7 +6,7 @@
 
 * Jianxiang Li - 9614
 
-* Ivan Xu - Xuhf0429
+* Hongfang Xu - xuhf0429
 
 * Jiawang Lin - Jiawang L
 
