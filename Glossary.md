@@ -106,4 +106,4 @@ show a map and emotional states of moods in self's profile that have locations
 
 **display_other_map**
 
-show a map and emotional states and usernames of moods in my following list that have locations
+show a map and emotional states and usernames of moods in following list that have locations
