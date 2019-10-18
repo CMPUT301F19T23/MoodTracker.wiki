@@ -18,7 +18,7 @@
 
 * Working On it
 
-user story
+[User Story](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories)
 
 ### Project Part 3 Deliverables
 
