@@ -1,6 +1,6 @@
 ## Mood
-[US 01.01.01](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood)  
-[US 01.02.01](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood)
+[US 01.01.01](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood-1)  
+[US 01.02.01](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood-1)
 ## Other Moods Details
 ## Profile
 ## Mood History
@@ -8,7 +8,7 @@
 ## Geolocation and Maps
 
 ## Mood
-| First Header  | Second Header |
+| Type  | Description|
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|User Story ID | US 01.01.01  |
+| Description | Content Cell  |
