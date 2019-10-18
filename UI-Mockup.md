@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F19T23/MoodTracker/blob/master/diagrams/MoodTrackerMockups.png)
