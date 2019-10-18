@@ -27,10 +27,6 @@
 [US 06.02.01](#06.02.01)  
 [US 06.03.01](#06.03.01) 
    
-| <div style="width:200">property</div> | description                           |
-| ---- | ------------------------------------- |
-| `border-bottom-right-radius`            | Defines the shape of the bottom-right |
-
 ## Mood
 |<div style="width:150px">Type</div>  | Description| Points | Risk | 
 |  :---:   | --------------------------------------- |  :---:   | :---:  | 
@@ -104,20 +100,20 @@
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
 | US ID | <a name="01.03.01">US 01.03.01</a>  |
-| Description | Content Cell  |
+| Description | As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).  |
 
 ## Geolocation and Maps
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
 | US ID | <a name="01.01.01">US 01.01.01</a>  |
-| Description | Content Cell  |
+| Description | As a participant, I want to optionally attach my current location to a mood event.  |
 
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
 | US ID | <a name="01.02.01">US 01.02.01</a>  |
-| Description | Content Cell  |
+| Description | As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations). |
 
 | Type  | Description| Points | Risk |
 |  :---:   | ------------- |  :---:   | :---:  | 
 | US ID | <a name="01.03.01">US 01.03.01</a>  |
-| Description | Content Cell  |
+| Description | As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).  |
