@@ -8,12 +8,11 @@ an app that records people's mood and shares with others
 
 people who download and is currently using the app. They can add their moods, edit their mood history, and follow each other to view their current moods.
 
-
 **Owner:**
 
 person who posted the mood that someone is viewing.
 
-## Profile
+## App
 
 **Profile:**
 
@@ -47,12 +46,23 @@ a little picture of faces that go in accord with a mood. They are used to get a 
 
 a picture of the geographical area that the user is at, and contains location pins for all of the users inputted moods.
 
+**location**
+
+a spot on a map
+
+**my mood list**
+
+self's profile
+
+**following list**
+
+a list contains moods one follows
 
 ## Process
 
 **add**
 
-create a new mood event in profile
+create a new mood event in self's profile
 
 **view**
 
@@ -64,11 +74,15 @@ make changes to a mood object
 
 **delete**
 
-remove a mood object from profile
+remove a mood object from self's profile
 
 **sort**
 
-show mood objects of a profile in reverse chronological order
+put mood objects in reverse chronological order
+
+**display**
+
+show a sorted list of moods on screen
 
 **filter**
 
@@ -81,3 +95,15 @@ keep track of other user's recent moods
 **grant**
 
 allow other users to follow oneself
+
+**attach**
+
+select a location on map
+
+**display_my_map**
+
+show a map and emotional states of moods in self's profile that have locations
+
+**display_other_map**
+
+show a map and emotional states and usernames of moods in my following list that have locations
