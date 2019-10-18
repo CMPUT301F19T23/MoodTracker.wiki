@@ -28,7 +28,7 @@
 [US 06.03.01](#06.03.01) 
    
 ## Mood
-| <div style="width:150px">Type</div>  | <div style="width:150px">Description</div> | Points | Risk | 
+| Type</div | Description | Points | Risk | 
 |  :---:   | --------------------------------------- |  :---:   | :---:  | 
 | US ID | <a name="01.01.01">US 01.01.01</a>  | 1 | 1 | 
 | Description | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.  |
@@ -44,34 +44,34 @@
 | Description | As a participant, I want to view a given mood event and all its available details.            |
 
 | Type  | Description| Points | Risk | 
-|  :---: | ------------- |  :---:   | :---:  | 
+|  :---: |  ---------------------------------------  |  :---:   | :---:  | 
 | US ID | <a name="01.04.01">US 01.04.01</a>  |
 | Description | As a participant, I want to edit the details of a given mood event of mine.  |
 
 | Type  | Description| Points | Risk | 
-| :---:  | ------------- |  :---:   | :---:  | 
+| :---:  |  ---------------------------------------  |  :---:   | :---:  | 
 | US ID | <a name="01.05.01">US 01.05.01</a>  |
 | Description | As a participant, I want to delete a given mood event of mine.|
 
 ## Other Mood Details
 | Type  | Description| Points | Risk | 
-|  :---:   | ------------- |  :---:   | :---:  | 
+|  :---:   |  ---------------------------------------  |  :---:   | :---:  | 
 | US ID | <a name="02.01.01">US 02.01.01</a>  |
 | Description | As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).  |
 
 | Type  | Description| Points | Risk | 
-|  :---:   | ------------- |  :---:   | :---:  | 
+|  :---:   |  ---------------------------------------  |  :---:   | :---:  | 
 | US ID | <a name="02.02.01">US 02.02.01</a>  |
 | Description | As a participant, I want to express the reason why for a mood event using a photograph.  |
 
 | Type  | Description| Points | Risk | 
-|  :---:   | ------------- |  :---:   | :---:  | 
+|  :---:   |  --------------------------------------- |  :---:   | :---:  | 
 | US ID | <a name="02.03.01">US 02.03.01</a>  |
 | Description | As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.  |
 
 ## Profile
 | <div style="width:150px">Type</div>   | <div style="width:150px">Description</div> | Points | Risk |
-|  :---:   | ------------- |  :---:   | :---:  | 
+|  :---:   |  ---------------------------------------  |  :---:   | :---:  | 
 | US ID | <a name="03.01.01">US 03.01.01</a>  |
 | Description | As a user, I want a profile with a unique username.  |
 
