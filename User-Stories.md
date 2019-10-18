@@ -28,7 +28,7 @@
 [US 06.03.01](#06.03.01) 
    
 ## Mood
-|<div style="width:150px">Type</div>  | Description| Points | Risk | 
+| <div style="width:150px">Type</div>  | Description| Points | Risk | 
 |  :---:   | --------------------------------------- |  :---:   | :---:  | 
 | US ID | <a name="01.01.01">US 01.01.01</a>  | 1 | 1 | 
 | Description | As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.  |
