@@ -1,44 +1,44 @@
 ### Mood
-US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
-[US 01.01.01](#01.01.01) | Add mood event| 1 | low |
-[US 01.02.01](#01.02.01) | Add emotions & color| 1 | low |
-[US 01.03.01](#01.03.01) | User view own mood | 2 | low |
-[US 01.04.01](#01.04.01) | User edit mood details| 2 | low |
-[US 01.05.01](#01.05.01) | Add mood event| 1 | low |  
+[US 01.01.01](#01.01.01) | Add Mood Event &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | 1 | low |
+[US 01.02.01](#01.02.01) | Add Emotions & Color| 1 | low |
+[US 01.03.01](#01.03.01) | User View Own Mood | 2 | low |
+[US 01.04.01](#01.04.01) | User Edit Mood Details| 2 | low |
+[US 01.05.01](#01.05.01) | Delete Mood event| 1 | low |  
 
 ### Other Moods Details
-US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
-[US 02.01.01](#02.01.01) | Brief Textual Explain| 2 | low |  
+[US 02.01.01](#02.01.01) | Brief Textual Explain  | 2 | low |  
 [US 02.02.01](#02.02.01) | Insert a Photograph| 3 | low | 
-[US 02.03.01](#02.03.01) | Describe Social Situation| 1 | low |    
+[US 02.03.01](#02.03.01) | State Social Situation| 1 | low |    
 
 ### Profile
-US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
-[US 03.01.01](#03.01.01) | Unique User Profile| 3 | low |
+[US 03.01.01](#03.01.01) | Unique User Profile | 3 | low |
 
 ### Mood History
-US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
-[US 04.01.01](#04.01.01) | View sorted mood history| 1 | low |  
-[US 04.02.01](#04.02.01) |Filter mood history with emoji and colors| 1 | low |
+[US 04.01.01](#04.01.01) | View Sorted mood history | 1 | low |  
+[US 04.02.01](#04.02.01) | Mood Filter | 1 | low |
 
 ### Mood Following and Sharing
-US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
-[US 05.01.01](#05.01.01) | Follow other people | 1 | low | 
-[US 05.02.01](#05.02.01) | Allow others to follow | 1 | low | 
-[US 05.03.01](#05.03.01) | View the mood history of others | 2 | low | 
+[US 05.01.01](#05.01.01) | Follow Others | 1 | low | 
+[US 05.02.01](#05.02.01) | Allow to Follow | 1 | low | 
+[US 05.03.01](#05.03.01) | Friends Mood Events View | 2 | low | 
   
 
 ### Geolocation and Maps
-US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
+US ID | Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Points | Risk  |
 :---: | :------------ |  :---:   | :---: |
 [US 06.01.01](#06.01.01) | Attach Current Location | 5 | low | 
 [US 06.02.01](#06.02.01) | Map of Mood Events | 5 | low | 
-[US 06.03.01](#06.03.01) | Map of Moods Events of Others| 5 | low | 
+[US 06.03.01](#06.03.01) | Friend's Map of Moods Events| 5 | low | 
 
 
 ## Mood
