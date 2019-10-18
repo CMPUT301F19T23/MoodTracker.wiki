@@ -1,6 +1,8 @@
 ## Mood
-[mood link for now](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood)
+[US 01.01.01](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood)
+[US 01.02.01](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood)
 ## Other Moods Details
-## Mood History
 ## Profile
-## 
+## Mood History
+## Mood Following and Sharing
+## Geolocation and Maps
