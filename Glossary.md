@@ -114,9 +114,9 @@ show a map and emotional states and usernames of moods in following list that ha
 
 ## View
 
-**my list screen**
+**list screen**
 
-display self's profile
+display a list of moods
 
 **add mood screen**
 
