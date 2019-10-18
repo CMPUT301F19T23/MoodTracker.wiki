@@ -1,5 +1,5 @@
 ## Mood
-[US 01.01.01](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood)
+[US 01.01.01](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood)  
 [US 01.02.01](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood)
 ## Other Moods Details
 ## Profile
