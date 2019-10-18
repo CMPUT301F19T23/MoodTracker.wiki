@@ -1,0 +1,7 @@
+mood
+
+US 01.01.01
+
+as a user, I want to record my daily mood change. I write down what I feel and when I feel it. I may also record in what situation I have such feeling
+
+US 01.02.01
