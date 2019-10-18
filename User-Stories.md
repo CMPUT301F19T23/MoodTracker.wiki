@@ -13,31 +13,31 @@
 
 ## Mood
 | Type  | Description|
-| ------------- | ------------- |
-|User Story ID | <a name="01.01.01">US 01.01.01</a>  |
+|  :---:   | ------------- |
+| User Story ID | <a name="01.01.01">US 01.01.01</a>  |
 | Description | Content Cell  |
 
 | Type  | Description|
-| ------------- | ------------- |
-|User Story ID | <a name="01.02.01">US 01.02.01</a>  |
+|  :---:   | ------------- |
+| User Story ID | <a name="01.02.01">US 01.02.01</a>  |
 | Description | Content Cell  |
 
 | Type  | Description|
-| ------------- | ------------- |
+|  :---:   | ------------- |
 |User Story ID | <a name="01.03.01">US 01.03.01</a>  |
 | Description | Content Cell  |
 
 | Type  | Description|
-| ------------- | ------------- |
+|  :---: | ------------- |
 |User Story ID | <a name="01.04.01">US 01.04.01</a>  |
 | Description | Content Cell  |
 
 | Type  | Description|
-| ------------- | ------------- |
+| :---:  | ------------- |
 |User Story ID | <a name="01.05.01">US 01.05.01</a>  |
 | Description | Content Cell  |
 
 | Type  | Description|
-| ------------- | ------------- |
+|  :---:  | ------------- |
 |User Story ID | <a name="01.02.01">US 01.02.01</a>  |
 | Description | Content Cell  |
