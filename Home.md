@@ -29,17 +29,6 @@
 
 * [Addressing Feedback](https://github.com/CMPUT301F19T23/MoodTracker/wiki/Addressing-Feedback)
 
-* Ohi Ahimie - Add Event Screen (Code)
-
-* Jianxiang Li - User Mood History Screen (UI&Code)
-
-* Hongfang Xu - 
-
-* Jiawang Lin - Add Event Screen(UI)
-
-* Connor Neureuter - 
-
-* Chaoyi Cheng - View & Editing Screen 
 
 ### Project Part 4 Deliverables
 
