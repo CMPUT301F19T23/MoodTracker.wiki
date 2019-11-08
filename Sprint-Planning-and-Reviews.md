@@ -1,10 +1,4 @@
-* Hongfang are working on UI and Activity Classes for Creating, Editing/Deleting and Viewing moods. 
-* Jiawang are working on debug and wrote one version of login for firebase.
-* Ohi are working on moodevent class and another vergion of database.
-* Chaoyi are working on UI and login code.
-* Jianxiang worked on some part of edit and add activity.
-
-Sprint 1: Friday Oct 25th to Wednesday Oct30th
+Sprint 1: Friday Oct 25th to Wednesday Oct 30th
 Goals: Complete User stories: US 01.01.01, US 01.02.01, US 01.03.01, US 01.04.01, US 02.01.01 Basic mood creation and editing.
 
 Distribution: 
@@ -20,8 +14,10 @@ Sprint 2: Thursday Oct 31 to Friday Nov 8
 Goals: Complete unfinished features from previous sprint, plus: US 01.05.01, US 02.03.01, US 03.01.01, US 04.01.01, US 04.02.01
 
 Distribution: 
-* Ohi: Database communication in multiple classes, Activity writing
+* Ohi: Database communication in multiple classes, Activity writing, Debugging
 * Hongfang: All UI except for login screen
-* Jiawang: Testing, UI assistance
+* Jiawang: Testing and debugging, UI assistance
 * George: Finish MoodEventHistory
-* Chaoyi: Database communication in multiple classes, Login UI and login database
+* Chaoyi: Database communication in multiple classes, Login UI and login database, Debugging
+
+Completed: All stated User stories. (caveat: moods can be created and edited, but are not yet persistent)
