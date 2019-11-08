@@ -27,6 +27,8 @@
 
 * [Sprint Planing and Review](https://github.com/CMPUT301F19T23/MoodTracker/wiki/Sprint-Planning-and-Reviews)
 
+* [Addressing Feedback](https://github.com/CMPUT301F19T23/MoodTracker/wiki/Addressing-Feedback)
+
 * Ohi Ahimie - Add Event Screen (Code)
 
 * Jianxiang Li - User Mood History Screen (UI&Code)
