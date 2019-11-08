@@ -25,7 +25,17 @@
 
 ### Project Part 3 Deliverables
 
-* To Be Completed
+* Ohi Ahimie - Add Event Screen (Code)
+
+* Jianxiang Li - User Mood History Screen (UI&Code)
+
+* Hongfang Xu - 
+
+* Jiawang Lin - Add Event Screen(UI)
+
+* Connor Neureuter - 
+
+* Chaoyi Cheng - View & Editing Screen 
 
 ### Project Part 4 Deliverables
 
