@@ -7,12 +7,12 @@
 Sprint 1: Friday Oct 25th to Wednesday Oct30th
 Goals: Complete User stories: US 01.01.01, US 01.02.01, US 01.03.01, US 01.04.01, US 02.01.01 Basic mood creation and editing.
 
-Distribution:
-   Ohi: Create MoodEvent Class, documentation and testing
-   Connor and Hongfang: MoodCreator UI and Activity
-   Jiawang: extra tests and UI testing
-   George: Begin on MoodEventHistory
-   Chaoyi: Begin on database
+Distribution: 
+* Ohi: Create MoodEvent Class, documentation and testing
+* Connor and Hongfang: MoodCreator UI and Activity
+* Jiawang: extra tests and UI testing
+* George: Begin on MoodEventHistory
+* Chaoyi: Begin on database
 
 Completed : MoodEvent Class, preliminary database and login screen. 
 
