@@ -22,5 +22,5 @@ Connor Neureuter:
 * Object Oriented Design assistance
 * Main Wiki set-up
 
-George Li:
+Jianxiang Li:
 * Glossary
