@@ -25,6 +25,8 @@
 
 ### Project Part 3 Deliverables
 
+* [Sprint Planing and Review](https://github.com/CMPUT301F19T23/MoodTracker/wiki/Sprint-Planning-and-Reviews)
+
 * Ohi Ahimie - Add Event Screen (Code)
 
 * Jianxiang Li - User Mood History Screen (UI&Code)
