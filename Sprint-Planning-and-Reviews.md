@@ -18,3 +18,10 @@ Completed : MoodEvent Class, preliminary database and login screen.
 
 Sprint 2: Thursday Oct 31 to Friday Nov 8
 Goals: Complete unfinished features from previous sprint, plus: US 01.05.01, US 02.03.01, US 03.01.01, US 04.01.01, US 04.02.01
+
+Distribution: 
+* Ohi: Database communication in multiple classes, Activity writing
+* Hongfang: All UI except for login screen
+* Jiawang: Testing, UI assistance
+* George: Finish MoodEventHistory
+* Chaoyi: Database communication in multiple classes, Login UI and login database
