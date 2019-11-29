@@ -27,3 +27,14 @@
 ### Tool Practices
 * Use Trello to distribute work and time
 * For GitHub, we tried at least commits 1 change to the code; and solve the merge conflicts
+
+
+## Part 3
+### User Interface Mockup and Storyboard
+* Color combination is changed according to TA's feedback.  
+* Story board is slightly changed.  
+### Object-Oriented Analysis
+* We modified UML diagram to make it proper to our project.  
+### Glossary and Information Sources
+
+
