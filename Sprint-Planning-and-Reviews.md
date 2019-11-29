@@ -24,3 +24,22 @@ Distribution:
 Completed: All stated User stories. (caveat: moods can be created and edited, but are not yet persistent)
 
 # Part 4
+## Sprint 1 - Saturday Nov.2nd to Friday Nov.8th
+### Complete User stories: 
+* US 05.01.01 - Follow others
+* US 05.03.01 - View friends mood events
+* US 06.01.01 - Create user's own map view of mood events.   
+
+### Finish the test case:   
+* Junit test case
+
+### Distribution:
+**Ohi:**  US 05.01.01 - Follow others; Update the database (black screen problem) 
+
+**Hongfang:**  US 05.03.01 - View friends mood events; Add code documentation
+
+**Jiawang:**  Junit test case; Change UI base on feedback
+
+**Chaoyi:** US 06.01.01 - Create user's own map view of mood events; Recording the sprint meeting
+
+
