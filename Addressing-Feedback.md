@@ -15,10 +15,11 @@
 * Feedbacks are addressed for the UML
 * Layered design 
 ### Product Backlog
-* Clearly state the user stories which are done for this part
+* Clearly state the user stories which are done for this part  </br>
+[click](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood)
 ### User Interface Mockups and Storyboard Sequences 
 * Updated according to the requirement.
-* Covers important requirements
+* Covers important requirements  </br>
 [click](https://github.com/CMPUT301F19T23/MoodTracker/tree/master/diagrams)
 ### Sprint Planning and Reviews
 * User stories are completely done
