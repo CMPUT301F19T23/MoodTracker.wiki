@@ -33,6 +33,7 @@
 ### Project Part 4 Deliverables
 
 * [Sprint Planing and Review](https://github.com/CMPUT301F19T23/MoodTracker/wiki/Sprint-Planning-and-Reviews#part-4)
+* [Addressing Feedback](https://github.com/CMPUT301F19T23/MoodTracker/wiki/Addressing-Feedback)
 
 ### Project Part 5 Deliverables
 
