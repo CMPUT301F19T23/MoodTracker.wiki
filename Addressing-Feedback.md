@@ -12,19 +12,19 @@
 * Junit and Intent test cases are added
 ### Object-Oriented Design 
 * UML changed to match the design 
-* Feedbacks are addressed for the UML
-* Layered design 
+* Feedbacks are addressed for the UML<br/>
+[click](https://github.com/CMPUT301F19T23/MoodTracker/wiki/UML-Diagram)
 ### Product Backlog
 * Clearly state the user stories which are done for this part<br/>
 [click](https://github.com/CMPUT301F19T23/MoodTracker/wiki/User-Stories#mood)
 ### User Interface Mockups and Storyboard Sequences 
 * Updated according to the requirement.
 * Covers important requirements<br/>
-[click](https://github.com/CMPUT301F19T23/MoodTracker/tree/master/diagrams)
+[click](https://github.com/CMPUT301F19T23/MoodTracker/wiki/UI-Mockup#ui-diagrams) [click](https://github.com/CMPUT301F19T23/MoodTracker/tree/master/diagrams)
 ### Sprint Planning and Reviews
 * User stories are completely done
-* Miscommunication among members
-<br/>
+* Miscommunication among members<br/>
+[click](https://github.com/CMPUT301F19T23/MoodTracker/wiki/Sprint-Planning-and-Reviews#part-4)
 ### Demonstration
 * Four of us meet at least twice a week for meeting and work discussion
 ### Tool Practices
