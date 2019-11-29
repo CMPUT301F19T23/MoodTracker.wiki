@@ -30,16 +30,61 @@ Completed: All stated User stories. (caveat: moods can be created and edited, bu
 * US 05.03.01 - View friends mood events
 * US 06.01.01 - Create user's own map view of mood events.   
 
-### Finish the test case:   
-* Junit test case
-
 ### Distribution:
 **Ohi:**  US 05.01.01 - Follow others; Update the database (black screen problem) 
 
 **Hongfang:**  US 05.03.01 - View friends mood events; Add code documentation
 
-**Jiawang:**  Junit test case; Change UI base on feedback
+**Jiawang:**  Change UI base on feedback; Create all UIs for the user stories we need to work on
 
-**Chaoyi:** US 06.01.01 - Create user's own map view of mood events; Recording the sprint meeting
+**Chaoyi:** US 06.01.01 - Create user's own map view of mood events
 
 
+## Sprint 2 - Saturday Nov.9th to Friday Nov.15th
+### Complete User stories: 
+* US 05.02.01 - Grant others to follow
+* US 06.02.01 - See a map of the mood events   
+
+### Finish the test case:   
+* Junit test case
+
+### Distribution:
+**Ohi:**  US 05.02.01 - Grant others to follow; Change the whole database 
+
+**Hongfang:**  Keep testing the code we have; Add code documentation
+
+**Jiawang:**  Junit test case; 
+
+**Chaoyi:**  US 06.03.01 - See the map view of friend that contains all their mood events 
+
+## Sprint 3 - Saturday Nov.16th to Friday Nov.22nd
+### User stories in progress 
+* debugging and updates
+
+### Finish the test case:   
+* Intent test case
+
+### Distribution:
+**Ohi:**  User stories; Database
+
+**Hongfang:**  User stories; Improves the UIs 
+
+**Jiawang:**  Test case; 
+
+**Chaoyi:**  Organize the record of the sprint meeting
+
+## Sprint 4 - Saturday Nov.23rd to Friday Nov.29th
+### User stories in progress 
+* debugging and updates
+
+### Finish major:   
+* Intent test case
+
+### Distribution:
+**Ohi:**  User stories; Database
+
+**Hongfang:**  User stories; Improves the UIs 
+
+**Jiawang:**  Test case; 
+
+**Chaoyi:**  Organize the record of the sprint meeting
