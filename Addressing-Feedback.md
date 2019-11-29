@@ -10,10 +10,10 @@
 * User class has documentations.
 ### Test Cases
 * Junit and Intent test cases are added
-### Object-Oriented Design  ???
+### Object-Oriented Design 
 * UML changed to match the design 
 * Feedbacks are addressed for the UML
-* Layered design  ???
+* Layered design 
 ### Product Backlog
 * Clearly state the user stories which are done for this part
 ### User Interface Mockups and Storyboard Sequences  ???
@@ -21,7 +21,7 @@
 * Covers important requirements
 ### Sprint Planning and Reviews
 * User stories are completely done
-* Miscommunication amongmembers
+* Miscommunication among members
 ### Demonstration
 * Four of us meet at least twice a week for meeting and work discussion
 ### Tool Practices
