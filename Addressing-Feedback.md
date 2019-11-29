@@ -1,0 +1,29 @@
+## Part 4
+### Addressing Feedback 
+* Feedbacks is addressed
+### Code Base of Prototype
+* All the requirements are implemented.
+* UML changed to match the design. 
+* Many comments added.
+### Code Documentation
+* Code documentation is added to all documents.
+* User class has documentations.
+### Test Cases
+* Junit and Intent test cases are added
+### Object-Oriented Design  ???
+* UML changed to match the design 
+* Feedbacks are addressed for the UML
+* Layered design  ???
+### Product Backlog
+* Clearly state the user stories which are done for this part
+### User Interface Mockups and Storyboard Sequences  ???
+* Are not updated according to the requirement.
+* Covers important requirements
+### Sprint Planning and Reviews
+* User stories are completely done
+* Miscommunication amongmembers
+### Demonstration
+* Four of us meet at least twice a week for meeting and work discussion
+### Tool Practices
+* Use Trello to distribute work and time
+* For GitHub, we tried at least commits 1 change to the code; and solve the merge conflicts
