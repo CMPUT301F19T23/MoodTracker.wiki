@@ -28,6 +28,8 @@
 * Use Trello to distribute work and time
 * For GitHub, we tried at least commits 1 change to the code; and solve the merge conflicts
 
+[Go Back Home Page](https://github.com/CMPUT301F19T23/MoodTracker/wiki#welcome-to-the-moodtracker-wiki)
+
 
 ## Part 3
 ### User Interface Mockup and Storyboard
@@ -35,6 +37,6 @@
 * Story board is slightly changed.  
 ### Object-Oriented Analysis
 * We modified UML diagram to make it proper to our project.  
-### Glossary and Information Sources
 
 
+[Go Back Home Page](https://github.com/CMPUT301F19T23/MoodTracker/wiki#welcome-to-the-moodtracker-wiki)
