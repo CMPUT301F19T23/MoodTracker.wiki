@@ -1,3 +1,4 @@
+# Part 3
 Sprint 1: Friday Oct 25th to Wednesday Oct 30th
 Goals: Complete User stories: US 01.01.01, US 01.02.01, US 01.03.01, US 01.04.01, US 02.01.01 Basic mood creation and editing.
 
@@ -21,3 +22,5 @@ Distribution:
 * Chaoyi: Database communication in multiple classes, Login UI and login database, Debugging
 
 Completed: All stated User stories. (caveat: moods can be created and edited, but are not yet persistent)
+
+# Part 4
