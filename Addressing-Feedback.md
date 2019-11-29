@@ -14,17 +14,18 @@
 ### Code Base of Prototype
 * All the requirements are implemented.
 * UML changed to match the design. 
-* Lack of comments
+* Many comments added.
 ### Code Documentation
-* Documentation is not enough.
-* User class has no documentation.
+* Code documentation is added to all documents.
+* User class has documentations.
 ### Test Cases
-* No test cases
-### Object-Oriented Design
-* Feedbacks are not addressed for the UML
+* Junit and Intent test cases are added
+### Object-Oriented Design (
+* UML changed to match the design. 
+* Feedbacks are addressed for the UML
 * Layered design
 ### Product Backlog
-* Clearly identify/state the user stories which are done in the project part 3
+* Clearly state the user stories which are done for this part
 ### User Interface Mockups and Storyboard Sequences
 * Are not updated according to the requirement.
 * Covers important requirements
