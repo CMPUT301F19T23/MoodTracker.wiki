@@ -16,8 +16,8 @@
 * Layered design 
 ### Product Backlog
 * Clearly state the user stories which are done for this part
-### User Interface Mockups and Storyboard Sequences  ???
-* Are not updated according to the requirement.
+### User Interface Mockups and Storyboard Sequences 
+* Updated according to the requirement.
 * Covers important requirements
 ### Sprint Planning and Reviews
 * User stories are completely done
