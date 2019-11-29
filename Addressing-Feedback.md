@@ -19,6 +19,7 @@
 ### User Interface Mockups and Storyboard Sequences 
 * Updated according to the requirement.
 * Covers important requirements
+[click](https://github.com/CMPUT301F19T23/MoodTracker/tree/master/diagrams)
 ### Sprint Planning and Reviews
 * User stories are completely done
 * Miscommunication among members
