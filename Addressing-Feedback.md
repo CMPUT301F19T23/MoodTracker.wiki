@@ -10,10 +10,10 @@
 
 ## Part 4
 ### Addressing Feedback 
-* Feedbacks are not addressed
+* Feedbacks is addressed
 ### Code Base of Prototype
-* Less than half of the requirements are implemented.
-* Design does not match UML completely.
+* All the requirements are implemented.
+* UML changed to match the design. 
 * Lack of comments
 ### Code Documentation
 * Documentation is not enough.
