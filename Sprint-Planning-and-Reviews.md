@@ -83,8 +83,8 @@ Completed: All stated User stories. (caveat: moods can be created and edited, bu
 ### Distribution:
 **Ohi:**  User stories; Database
 
-**Hongfang:**  User stories; Improves the UIs 
+**Hongfang:**  Improves the UIs, adding Javadocs and comments 
 
-**Jiawang:**  Test case; 
+**Jiawang:** Finish test case; 
 
-**Chaoyi:**  Organize the record of the sprint meeting
+**Chaoyi:**  Organize the record of the sprint meeting, finish view on map activities
